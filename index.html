@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SAYMAN CROP | Gaming</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        SAYMAN <span>CROP</span>
+    </div>
+
+    <nav>
+        <a href="#home">خانه</a>
+        <a href="#games">بازی‌ها</a>
+        <a href="#videos">ویدیوها</a>
+        <a href="#profile">پروفایل</a>
+        <a href="login.html">ورود</a>
+    </nav>
+
+</header>
+
+
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <p class="small-title">WELCOME TO</p>
+
+        <h1>SAYMAN <span>CROP</span></h1>
+
+        <p>
+            دنیای گیمینگ، ویدیو و سرگرمی
+            <br>
+            همه در یک جا 🎮
+        </p>
+
+        <div class="buttons">
+
+            <a href="#games" class="btn main-btn">
+                🎮 شروع گیم
+            </a>
+
+            <a href="#videos" class="btn">
+                📺 ویدیوها
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="games" class="section">
+
+    <h2>🎮 بازی‌ها</h2>
+
+    <p class="section-text">
+        بازی مورد علاقه‌ات رو پیدا کن
+    </p>
+
+    <input
+        type="text"
+        id="search"
+        placeholder="🔍 جستجوی بازی..."
+    >
+
+    <div class="games">
+
+
+        <div class="game minecraft">
+
+            <div class="game-content">
+
+                <h3>⛏️ Minecraft</h3>
+
+                <p>
+                    مود، مپ و ماجراجویی
+                </p>
+
+                <button onclick="gameInfo('Minecraft')">
+                    مشاهده
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="game cod">
+
+            <div class="game-content">
+
+                <h3>🔫 Call of Duty</h3>
+
+                <p>
+                    نبرد و گیم‌پلی هیجانی
+                </p>
+
+                <button onclick="gameInfo('Call of Duty')">
+                    مشاهده
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="game gta">
+
+            <div class="game-content">
+
+                <h3>🚗 GTA V</h3>
+
+                <p>
+                    دنیای آزاد و ماجراجویی
+                </p>
+
+                <button onclick="gameInfo('GTA V')">
+                    مشاهده
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="game fifa">
+
+            <div class="game-content">
+
+                <h3>⚽ FIFA</h3>
+
+                <p>
+                    فوتبال و رقابت
+                </p>
+
+                <button onclick="gameInfo('FIFA')">
+                    مشاهده
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="game roblox">
+
+            <div class="game-content">
+
+                <h3>🧱 Roblox</h3>
+
+                <p>
+                    هزاران بازی مختلف
+                </p>
+
+                <button onclick="gameInfo('Roblox')">
+                    مشاهده
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="game fortnite">
+
+            <div class="game-content">
+
+                <h3>🔥 Fortnite</h3>
+
+                <p>
+                    نبرد و بقا
+                </p>
+
+                <button onclick="gameInfo('Fortnite')">
+                    مشاهده
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="game resident">
+
+            <div class="game-content">
+
+                <h3>👻 Resident Evil</h3>
+
+                <p>
+                    داستان و ماجراجویی
+                </p>
+
+                <button onclick="gameInfo('Resident Evil')">
+                    مشاهده
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="game truck">
+
+            <div class="game-content">
+
+                <h3>🚛 Euro Truck</h3>
+
+                <p>
+                    رانندگی و سفر
+                </p>
+
+                <button onclick="gameInfo('Euro Truck Simulator')">
+                    مشاهده
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="videos" class="section dark-section">
+
+    <h2>📺 ویدیوهای SAYMAN CROP</h2>
+
+    <div class="video-card">
+
+        <div class="play">▶</div>
+
+        <h3>🎬 جدیدترین ویدیو</h3>
+
+        <p>
+            ویدیوهای گیمینگ SAYMAN CROP
+        </p>
+
+        <button onclick="videoMessage()">
+            مشاهده ویدیو
+        </button>
+<a href="videos.html" class="btn main-btn">
+    📺 ویدیوهای من
+</a>
+    </div>
+
+</section>
+
+
+<section id="profile" class="section">
+
+    <h2>👤 پروفایل گیمر</h2>
+
+    <div class="profile-card">
+
+<div class="avatar">
+    <img src="images/profile.jpg" alt="SAYMAN CROP">
+</div>
+
+        <h3>SAYMAN CROP</h3>
+
+        <p class="online">
+            ● آنلاین
+        </p>
+
+        <div class="stats">
+
+            <div>
+                <strong>120</strong>
+                <span>بازی</span>
+            </div>
+
+            <div>
+                <strong>35</strong>
+                <span>ویدیو</span>
+            </div>
+
+            <div>
+                <strong>850</strong>
+                <span>امتیاز</span>
+            </div>
+
+        </div>
+
+        <a href="login.html" class="btn main-btn">
+            ورود به حساب
+        </a>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    <h3>SAYMAN <span>CROP</span></h3>
+
+    <p>
+        ساخته شده برای گیمرها 🎮
+    </p>
+
+    <p class="copyright">
+        © 2026 SAYMAN CROP
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
