@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ورود | SAYMAN CROP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="login">
+        <h1>🎮 SAYMAN CROP</h1>
+        <h2>ورود به حساب</h2>
+
+        <input id="username" type="text" placeholder="نام کاربری">
+        <input id="password" type="password" placeholder="رمز عبور">
+
+        <button onclick="login()">ورود</button>
+
+        <p id="message"></p>
+
+        <a href="index.html">← برگشت به سایت</a>
+    </div>
+
+    <script>
+        function login() {
+            const username = document.getElementById("username").value;
+            const password = document.getElementById("password").value;
+            const message = document.getElementById("message");
+
+            if (username === "" || password === "") {
+                message.textContent = "لطفاً همه قسمت‌ها را پر کن!";
+                message.style.color = "orange";
+            } else {
+                message.textContent = "🎉 خوش آمدی " + username + "!";
+                message.style.color = "#ffd400";
+            }
+        }
+    </script>
+
+</body>
+</html>html>
+.login {
+    width: 350px;
+    max-width: 90%;
+    margin: 100px auto;
+    padding: 35px;
+    background: #151515;
+    border: 1px solid #333;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.login h1 {
+    color: #ffd400;
+    font-size: 28px;
+}
+
+.login h2 {
+    color: #ffd400;
+}
+
+.login input {
+    width: 100%;
+    padding: 13px;
+    margin: 8px 0;
+    border: 1px solid #333;
+    border-radius: 8px;
+    background: #080808;
+    color: white;
+}
+
+.login button {
+    width: 100%;
+    padding: 13px;
+    margin: 15px 0;
+    border: none;
+    border-radius: 8px;
+    background: #ffd400;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login a {
+    color: #ffd400;
+    text-decoration: none;
+}
